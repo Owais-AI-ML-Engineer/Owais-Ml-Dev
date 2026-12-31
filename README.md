@@ -9,6 +9,9 @@ I take language models apart to see how they work, then build with them. The num
 
 Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://www.linkedin.com/in/mohammed-owais-shaikh-ai/) · [Email](mailto:owais.shaikh.ml.engineer@gmail.com)
 
+<br>
+<br>
+
 <!-- MAIN PROJECT: one LLM, stage by stage -->
 ### Inside a language model
 
@@ -21,6 +24,9 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 | `3` | **Load** | OpenAI's pretrained GPT-2 124M weights, mapped into my own layers |
 | `4` | **Fine-tune** | 40,000 instruction samples with loss masking and early stopping |
 | `5` | **Generate** | Temperature and top-k sampling |
+
+<br>
+<br>
 
 <!-- PROJECTS WITH LLMS: the newest first. For the next project, copy the part between START and END. -->
 ### Built on language models
@@ -35,6 +41,8 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
   </picture>
 </a>
 
+<br>
+
 | | What I built | How |
 | :--- | :--- | :--- |
 | `LLM` | **Structured output** | Speech to a fixed JSON schema, checked again by the backend |
@@ -43,8 +51,13 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 | `DATA` | **Offline sync** | PostgreSQL, numbered changes, the newest change wins |
 | `APP` | **Android app** | React Native and TypeScript |
 
+<br>
+
 [See the architecture, in pictures](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi#architecture)
 <!-- END -->
+
+<br>
+<br>
 
 <!-- TOOLKIT: tool badges -->
 ### Toolkit
@@ -60,6 +73,8 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
+<br>
+
 <!-- MORE: click to expand -->
 <details>
 <summary>Before LLMs</summary>
@@ -68,6 +83,8 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 Speech emotion recognition · Drowsiness detection · Face recognition attendance · Movie recommender
 
 </details>
+
+<br>
 
 <details>
 <summary>Background</summary>
@@ -78,6 +95,8 @@ Speech emotion recognition · Drowsiness detection · Face recognition attendanc
 - 2nd Runner-Up, CIIA National Competition, leading a team of four ([certificate](https://drive.google.com/file/d/1UBc7V9H57dBHvH4cNDfI0Xs84NKO-uLJ/view))
 
 </details>
+
+<br>
 
 <!-- NEXT -->
 **Next token:** RAG, LLM evaluation and AI agents.
