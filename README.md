@@ -12,7 +12,7 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 <!-- MAIN PROJECT: one LLM, stage by stage -->
 ### Inside a language model
 
-[**GPT-style transformer**](https://github.com/Owais-Ml-Dev/GPT-built-from-Scratch): GPT-2's architecture written in PyTorch, then taught to follow instructions.
+**GPT-style transformer**: GPT-2's architecture written in PyTorch, then taught to follow instructions.
 
 | | Stage | What happens |
 | :--- | :--- | :--- |
@@ -21,6 +21,30 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 | `3` | **Load** | OpenAI's pretrained GPT-2 124M weights, mapped into my own layers |
 | `4` | **Fine-tune** | 40,000 instruction samples with loss masking and early stopping |
 | `5` | **Generate** | Temperature and top-k sampling |
+
+<!-- PROJECTS WITH LLMS: the newest first. For the next project, copy the part between START and END. -->
+### Built on language models
+
+<!-- START -->
+[**Done**](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi): a voice to-do app. You speak in any language, and an LLM turns it into a structured task.
+
+<a href="https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owais-AI-ML-Engineer/done-react-native-fastapi/main/docs/images/hero-dark.svg" />
+    <img alt="Remind me to wash my bike on Sunday at 3 becomes a task with a title, a group and a reminder" src="https://raw.githubusercontent.com/Owais-AI-ML-Engineer/done-react-native-fastapi/main/docs/images/hero-light.svg" width="100%" />
+  </picture>
+</a>
+
+| | What I built | How |
+| :--- | :--- | :--- |
+| `LLM` | **Structured output** | Speech to a fixed JSON schema, checked again by the backend |
+| `LLM` | **Safe fallback** | Several keys and models, each tried at most once |
+| `API` | **Backend** | Python and FastAPI, as a modular monolith with borders guarded by a test |
+| `DATA` | **Offline sync** | PostgreSQL, numbered changes, the newest change wins |
+| `APP` | **Android app** | React Native and TypeScript |
+
+[See the architecture, in pictures](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi#architecture)
+<!-- END -->
 
 <!-- TOOLKIT: tool badges -->
 ### Toolkit
@@ -32,14 +56,16 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
 <!-- MORE: click to expand -->
 <details>
 <summary>Before LLMs</summary>
 <br/>
 
-[Speech emotion recognition](https://github.com/Owais-Ml-Dev/Speech-Emotion-Recognition-with-librosa) · [Drowsiness detection](https://github.com/Owais-Ml-Dev/Drowsiness-Detection-System) · [Face recognition attendance](https://github.com/Owais-Ml-Dev/Attendance_System) · [Movie recommender](https://github.com/Owais-Ml-Dev/Movie-Recomendation-System-)
+Speech emotion recognition · Drowsiness detection · Face recognition attendance · Movie recommender
 
 </details>
 
