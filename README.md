@@ -12,22 +12,6 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 <br>
 <br>
 
-<!-- MAIN PROJECT: one LLM, stage by stage -->
-### Inside a language model
-
-**GPT-style transformer**: GPT-2's architecture written in PyTorch, then taught to follow instructions.
-
-| | Stage | What happens |
-| :--- | :--- | :--- |
-| `1` | **Tokenize** | Byte-pair encoding with a 50,257-token vocabulary |
-| `2` | **Attend** | 12 transformer blocks, 12 causal attention heads each, 1,024-token context |
-| `3` | **Load** | OpenAI's pretrained GPT-2 124M weights, mapped into my own layers |
-| `4` | **Fine-tune** | 40,000 instruction samples with loss masking and early stopping |
-| `5` | **Generate** | Temperature and top-k sampling |
-
-<br>
-<br>
-
 <!-- PROJECTS WITH LLMS: the newest first. For the next project, copy the part between START and END. -->
 ### Built on language models
 
