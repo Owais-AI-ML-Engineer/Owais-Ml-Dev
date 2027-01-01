@@ -32,7 +32,7 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 ### Built on language models
 
 <!-- START -->
-[**Done**](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi): an AI to-do app. You say what you have to do, and an LLM turns it into a clear task.
+[**Done**](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi): an AI to-do app. The LLM only understands what you mean, and code does the rest.
 
 <a href="https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi">
   <picture>
@@ -41,31 +41,7 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
   </picture>
 </a>
 
-<br>
-
-**Minimum sufficient intelligence:** the LLM only understands what the user means. Code does the rest, without tokens.
-
-<a href="https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owais-AI-ML-Engineer/done-react-native-fastapi/main/docs/images/intent-dark.svg" />
-    <img alt="The LLM only understands the words. Code saves, changes, deletes, reminds and searches" src="https://raw.githubusercontent.com/Owais-AI-ML-Engineer/done-react-native-fastapi/main/docs/images/intent-light.svg" width="100%" />
-  </picture>
-</a>
-
-<br>
-
-| | What I built | How |
-| :--- | :--- | :--- |
-| `1` | **One request** | Gemini listens, writes the title, and finds the group and the reminder together |
-| `2` | **Structured output** | The LLM fills in a JSON schema, and the backend checks it again |
-| `3` | **Fewer tokens** | Minimal thinking, short lists and no chat history |
-| `4` | **Model routing** | Simple rules choose the first model, without another AI request |
-| `5` | **Model fallback** | Each key and model is tried at most once, so there are no endless retries |
-| `6` | **LLM backend** | Python, FastAPI and PostgreSQL, as a modular monolith |
-
-<br>
-
-[See the whole project, in pictures](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi)
+[Architecture, model routing, fallback and fewer tokens, in pictures](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi)
 <!-- END -->
 
 <br>
