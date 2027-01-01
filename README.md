@@ -32,7 +32,7 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 ### Built on language models
 
 <!-- START -->
-[**Done**](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi): a voice to-do app. You speak in any language, and an LLM turns it into a structured task.
+[**Done**](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi): an AI to-do app. You say what you have to do, and an LLM turns it into a clear task.
 
 <a href="https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi">
   <picture>
@@ -43,17 +43,29 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 
 <br>
 
-| | What I built | How |
-| :--- | :--- | :--- |
-| `LLM` | **Structured output** | Speech to a fixed JSON schema, checked again by the backend |
-| `LLM` | **Safe fallback** | Several keys and models, each tried at most once |
-| `API` | **Backend** | Python and FastAPI, as a modular monolith with borders guarded by a test |
-| `DATA` | **Offline sync** | PostgreSQL, numbered changes, the newest change wins |
-| `APP` | **Android app** | React Native and TypeScript |
+**Minimum sufficient intelligence:** the LLM only understands what the user means. Code does the rest, without tokens.
+
+<a href="https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Owais-AI-ML-Engineer/done-react-native-fastapi/main/docs/images/intent-dark.svg" />
+    <img alt="The LLM only understands the words. Code saves, changes, deletes, reminds and searches" src="https://raw.githubusercontent.com/Owais-AI-ML-Engineer/done-react-native-fastapi/main/docs/images/intent-light.svg" width="100%" />
+  </picture>
+</a>
 
 <br>
 
-[See the architecture, in pictures](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi#architecture)
+| | What I built | How |
+| :--- | :--- | :--- |
+| `1` | **One request** | Gemini listens, writes the title, and finds the group and the reminder together |
+| `2` | **Structured output** | The LLM fills in a JSON schema, and the backend checks it again |
+| `3` | **Fewer tokens** | Minimal thinking, short lists and no chat history |
+| `4` | **Model routing** | Simple rules choose the first model, without another AI request |
+| `5` | **Model fallback** | Each key and model is tried at most once, so there are no endless retries |
+| `6` | **LLM backend** | Python, FastAPI and PostgreSQL, as a modular monolith |
+
+<br>
+
+[See the whole project, in pictures](https://github.com/Owais-AI-ML-Engineer/done-react-native-fastapi)
 <!-- END -->
 
 <br>
@@ -66,33 +78,19 @@ Currently a Junior AI/ML Engineer at Fidar Imex, Mumbai · [LinkedIn](https://ww
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 <br>
 
-<!-- MORE: click to expand -->
-<details>
-<summary>Before LLMs</summary>
-<br/>
-
-Speech emotion recognition · Drowsiness detection · Face recognition attendance · Movie recommender
-
-</details>
-
-<br>
-
+<!-- BACKGROUND: click to expand -->
 <details>
 <summary>Background</summary>
 <br/>
 
 - BTech in Computer Science (AI & ML), M. H. Saboo Siddik College of Engineering, 2025, CGPI 8.44
-- Smart India Hackathon 2023 Grand Finalist, leading a team of six ([certificate](https://drive.google.com/file/d/1aAw4brjEdgk7V-FAcAVVH7JtOih5kpQw/view))
-- 2nd Runner-Up, CIIA National Competition, leading a team of four ([certificate](https://drive.google.com/file/d/1UBc7V9H57dBHvH4cNDfI0Xs84NKO-uLJ/view))
+- Smart India Hackathon 2023 Grand Finalist, leading a team of six
+- 2nd Runner-Up, CIIA National Competition, leading a team of four
 
 </details>
 
